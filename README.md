@@ -1,6 +1,6 @@
 # Predicting kidney failure from longitudinal pathology data
 
-SIT723 · Machine learning · External validation
+Machine learning · External validation
 
 These experiments compare how tree-based classifiers perform before and after tuning and adaptation to an external cohort.
 
@@ -22,4 +22,4 @@ Start with one family and compare the three training stages. For example, the [X
 
 *Predicting chronic kidney disease progression using small pathology datasets and explainable machine learning models*. Computer Methods and Programs in Biomedicine Update, 6 (2024), 100160. DOI 10.1016/j.cmpbup.2024.100160.
 
-These coursework experiments and the published study have distinct evaluation protocols.
+These experiments and the published study have distinct evaluation protocols.
